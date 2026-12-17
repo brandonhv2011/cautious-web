@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="An illustrated Army JROTC LET 1 field handbook with program history, achievements, uniform references, and ways to participate."
+    />
+    <meta name="theme-color" content="#293a2c" />
+    <title>Army JROTC LET 1 | Cadet Field Handbook</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500;600;700&family=Roboto+Slab:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="#panel-home" data-open-tab="home" aria-label="LET 1 Field Guide home">
+        <span class="brand-mark" aria-hidden="true">J</span>
+        <span class="brand-copy">
+          <strong>CADET FIELD GUIDE</strong>
+          <span>ARMY JROTC · LET 1</span>
+        </span>
+      </a>
+      <span class="header-note"><span class="status-dot"></span> CADET FIELD HANDBOOK · LET 1</span>
+      <div class="appearance-controls" aria-label="Appearance">
+        <details class="settings-menu">
+          <summary aria-label="Open display settings" title="Display settings">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.2a3.8 3.8 0 1 0 0 7.6 3.8 3.8 0 0 0 0-7.6Zm9 4.9v-2.2l-2.1-.6a7.1 7.1 0 0 0-.7-1.6l1.1-1.9-1.6-1.6-1.9 1.1a7.1 7.1 0 0 0-1.6-.7L13.6 3h-2.2l-.6 2.1a7.1 7.1 0 0 0-1.6.7L7.3 4.7 5.7 6.3l1.1 1.9a7.1 7.1 0 0 0-.7 1.6L4 10.4v2.2l2.1.6a7.1 7.1 0 0 0 .7 1.6l-1.1 1.9 1.6 1.6 1.9-1.1a7.1 7.1 0 0 0 1.6.7l.6 2.1h2.2l.6-2.1a7.1 7.1 0 0 0 1.6-.7l1.9 1.1 1.6-1.6-1.1-1.9a7.1 7.1 0 0 0 .7-1.6l2.1-.6Z"/></svg>
+          </summary>
+          <div class="settings-popover" aria-label="Text size settings">
+            <strong>Text size</strong>
+            <div class="zoom-controls">
+              <button type="button" data-zoom="down" aria-label="Decrease text size">A−</button>
+              <output id="zoom-level" aria-live="polite">100%</output>
+              <button type="button" data-zoom="up" aria-label="Increase text size">A+</button>
+            </div>
+            <small class="zoom-help">Scales text and layout together.</small>
+            <button class="zoom-reset" type="button" data-zoom="reset">Reset to 100%</button>
+          </div>
+        </details>
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+          <span aria-hidden="true">◐</span><span class="theme-toggle-label">Dark mode</span>
+        </button>
+        <label class="palette-control" for="palette-select">
+          <span>Color</span>
+          <select id="palette-select" aria-label="Choose a color theme">
+            <option value="olive">Olive</option>
+            <option value="navy">Navy</option>
+            <option value="plum">Plum</option>
+            <option value="terracotta">Terracotta</option>
+          </select>
+        </label>
+        <label class="palette-control language-control" for="language-select">
+          <span>Language</span>
+          <select id="language-select" aria-label="Translate the website" disabled>
+            <option value="en" selected>English (Original)</option>
+            <option value="es">Español</option>
+          </select>
+        </label>
+      </div>
+      <div class="translation-widget" id="google_translate_element" aria-hidden="true"></div>
+      <span class="translation-status" id="translation-status" role="status" aria-live="polite"></span>
+    </header>
+
+    <main id="main-content">
+      <section class="intro-band" aria-label="Introduction">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A GUIDE FOR NEW CADETS</p>
+          <h1>Army JROTC</h1>
+          <p class="intro-text">
+            Your first year in Army JROTC is about learning, trying new things, and
+            discovering what you can do as part of a team. Start here.
+          </p>
+          <a class="text-link" href="#topics" data-open-tab="participate">
+            Explore ways to participate <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <img class="intro-backdrop" src="images/achievement-cadets.jpg" alt="Army JROTC cadets wearing OCP uniforms stand in formation." />
+        <div class="intro-index" aria-hidden="true">01 / 05</div>
+      </section>
+
+      <nav class="topic-nav" id="topics" aria-label="Guide topics">
+        <div class="topic-nav-inner" role="tablist" aria-label="LET 1 guide">
+          <button class="topic-tab is-active" id="tab-home" type="button" role="tab" aria-selected="true" aria-controls="panel-home" tabindex="0" data-tab="home">
+            <span class="tab-number">01</span><span class="tab-icon" aria-hidden="true">⌂</span> Home
+          </button>
+          <button class="topic-tab" id="tab-purpose-history" type="button" role="tab" aria-selected="false" aria-controls="panel-purpose-history" tabindex="-1" data-tab="purpose-history">
+            <span class="tab-number">02</span><span class="tab-icon" aria-hidden="true">⌖</span> Purpose and history
+          </button>
+          <button class="topic-tab" id="tab-achievements" type="button" role="tab" aria-selected="false" aria-controls="panel-achievements" tabindex="-1" data-tab="achievements">
+            <span class="tab-number">03</span><span class="tab-icon" aria-hidden="true">★</span> Goals and Achievements
+          </button>
+          <button class="topic-tab" id="tab-important" type="button" role="tab" aria-selected="false" aria-controls="panel-important" tabindex="-1" data-tab="important">
+            <span class="tab-number">04</span><span class="tab-icon" aria-hidden="true">◆</span> Important
+          </button>
+          <button class="topic-tab" id="tab-participate" type="button" role="tab" aria-selected="false" aria-controls="panel-participate" tabindex="-1" data-tab="participate">
+            <span class="tab-number">05</span><span class="tab-icon" aria-hidden="true">☷</span> Participate
+          </button>
+        </div>
+      </nav>
+
+      <div class="content-wrap">
+        <section class="tab-panel is-active" id="panel-home" role="tabpanel" aria-labelledby="tab-home" tabindex="0" data-panel="home">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">01 — THE BIG PICTURE</p>
+              <h2>More than a class.<br /><em>A place to grow.</em></h2>
+            </div>
+            <p class="heading-aside">No experience needed. Bring curiosity, respect, and a willingness to learn.</p>
+          </div>
+
+          <figure class="tab-photo">
+            <img src="images/achievement-cord-example.jpg" alt="Wiesbaden High School JROTC color guard cadets march in ceremonial uniforms with shoulder cords." />
+            <figcaption><span class="activity-tag">ON THE TEAM · HOME</span><strong>Learn together. Lead together.</strong><small>Wiesbaden High School JROTC Color Guard · U.S. DoDEA · Public domain</small></figcaption>
+          </figure>
+
+          <div class="purpose-grid">
+            <article class="purpose-card purpose-card-main">
+              <span class="card-kicker">THE PURPOSE</span>
+              <h3>Building citizens<br />who make a difference.</h3>
+              <p>
+                Army Junior Reserve Officers’ Training Corps (JROTC) is a high-school
+                program that develops citizenship, leadership, personal responsibility,
+                and healthy habits. Cadets learn by practicing together—in class, in
+                leadership activities, and through service.
+              </p>
+              <p class="quiet-note">JROTC is an educational program, not a military enlistment program.</p>
+              <span class="card-ornament" aria-hidden="true">✳</span>
+            </article>
+            <article class="value-card">
+              <span class="value-icon" aria-hidden="true">01</span>
+              <h3>Lead</h3>
+              <p>Practice setting goals, communicating clearly, and helping a team succeed.</p>
+            </article>
+            <article class="value-card">
+              <span class="value-icon" aria-hidden="true">02</span>
+              <h3>Serve</h3>
+              <p>Take part in projects that support your school and local community.</p>
+            </article>
+            <article class="value-card">
+              <span class="value-icon" aria-hidden="true">03</span>
+              <h3>Grow</h3>
+              <p>Build confidence, fitness, self-discipline, and skills you can use anywhere.</p>
+            </article>
+          </div>
+
+          <section class="home-quick-guide" aria-labelledby="home-guide-title">
+            <div class="reference-heading">
+              <p class="eyebrow">YOUR FIRST LOOK</p>
+              <h3 id="home-guide-title">What to expect in JROTC.</h3>
+              <p>Learn a little at a time: how your unit is organized, what the uniform represents, and how to show up ready.</p>
+            </div>
+            <div class="home-guide-grid">
+              <a class="home-guide-card home-guide-team" href="#topics" data-open-tab="achievements" aria-label="Learn the team structure: open ranks and recognition">
+                <div><span class="activity-tag">RANK &amp; RESPONSIBILITY</span><h4>Learn the team structure.</h4><p>Cadet rank identifies responsibility within your battalion. Promotion standards and titles vary by unit; learn your own unit’s chart and chain of command.</p><span class="home-guide-action">View ranks and insignia <b aria-hidden="true">→</b></span></div>
+              </a>
+              <article class="home-guide-card home-guide-text">
+                <span class="activity-tag">UNIFORM &amp; TEAMWORK</span><h4>Practice the standard together.</h4><p>Expect to learn how to wear, care for, and inspect your assigned uniform. Cadets often help each other check details before class or ceremonies.</p>
+              </article>
+              <article class="home-guide-card home-guide-text">
+                <span class="activity-tag">YOUR FIRST WEEKS</span><h4>Curiosity is a good start.</h4><p>Expect classroom lessons, teamwork, leadership practice, and chances to try unit activities. Ask questions, follow your instructor’s direction, and take part at your own pace.</p>
+              </article>
+            </div>
+          </section>
+
+          <nav class="home-shortcuts" aria-label="Explore handbook tabs">
+            <a href="#topics" data-open-tab="purpose-history"><span>02 / EXPLORE</span><strong>Purpose &amp; history</strong><small>Mission, milestones, and cadet life</small><b aria-hidden="true">→</b></a>
+            <a href="#topics" data-open-tab="achievements"><span>03 / RECOGNIZE</span><strong>Ranks &amp; awards</strong><small>Insignia, ribbons, and recognition</small><b aria-hidden="true">→</b></a>
+            <a href="#topics" data-open-tab="important"><span>04 / PREPARE</span><strong>Uniform standards</strong><small>Wear, inspection, and chain of command</small><b aria-hidden="true">→</b></a>
+            <a href="#topics" data-open-tab="participate"><span>05 / TAKE PART</span><strong>Activities</strong><small>Find a team and know what to expect</small><b aria-hidden="true">→</b></a>
+          </nav>
+
+          <div class="source-credit">
+            <span class="source-label">HANDBOOK &amp; FURTHER READING</span>
+            <p>Read the <a href="https://cdn.armygamestudio.com/aau/jrotc/cmresources/CadetPortal/Unit%201/Global/UNIT%201_Text.pdf" target="_blank" rel="noopener noreferrer">JROTC LET 1 handbook</a> for course topics, and visit the <a href="https://www.usarmyjrotc.com/" target="_blank" rel="noopener noreferrer">Official U.S. Army JROTC program site</a>. Ask your instructor for your unit’s current handbook and local standards.</p>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="panel-purpose-history" role="tabpanel" aria-labelledby="tab-purpose-history" tabindex="0" data-panel="purpose-history" hidden>
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">02 — MISSION &amp; ORIGINS</p>
+              <h2>Purpose and history.</h2>
+            </div>
+            <p class="heading-aside">A school-based leadership program shaped by citizenship, service, and learning by doing.</p>
+          </div>
+
+          <figure class="tab-photo">
+            <img src="images/parade.jpg" alt="The Hohenfels JROTC battalion marches in formation during a community parade." />
+            <figcaption><span class="activity-tag">A LIVING TRADITION</span><strong>Citizenship connects learning to community.</strong><small>Hohenfels JROTC battalion in a parade · U.S. Army · Public domain</small></figcaption>
+          </figure>
+
+          <div class="history-layout">
+            <article class="history-purpose">
+              <p class="eyebrow">THE PROGRAM PURPOSE</p>
+              <h3>“To motivate young people to be better citizens.”</h3>
+              <p>That is the Army JROTC mission. In practice, cadets study citizenship and leadership, build communication and problem-solving skills, and take responsibility for team tasks. Classroom learning is reinforced through supervised activities, service learning, and opportunities to lead peers.</p>
+              <p>Cadets also learn how personal choices affect a team, how to set goals, and how to contribute respectfully to a school and community. Units may offer different activities, but education and citizenship remain central.</p>
+              <p class="quiet-note">JROTC is an educational program. Joining JROTC does not enlist a student in the military.</p>
+              <div class="history-seal" aria-hidden="true">LEARN <span>·</span> LEAD <span>·</span> SERVE</div>
+            </article>
+            <div class="history-timeline" aria-label="JROTC history highlights">
+              <article><span>1916</span><div><h3>Army JROTC is authorized</h3><p>The National Defense Act of 1916 provides for military training programs in secondary schools.</p></div></article>
+              <article><span>1964</span><div><h3>The program expands</h3><p>The ROTC Vitalization Act expands Junior ROTC opportunities beyond the Army to additional military services.</p></div></article>
+              <article><span>1966</span><div><h3>Air Force JROTC begins</h3><p>Air Force Junior ROTC is established, adding another service-sponsored high-school leadership program.</p></div></article>
+              <article><span>TODAY</span><div><h3>Leadership through education</h3><p>Students study citizenship and leadership while building teamwork and serving their communities through local units.</p></div></article>
+            </div>
+          </div>
+          <section class="history-objectives" aria-labelledby="history-objectives-title">
+            <div class="reference-heading">
+              <p class="eyebrow">PURPOSE IN PRACTICE</p>
+              <h3 id="history-objectives-title">What cadets learn to do.</h3>
+              <p>Lessons and activities turn the program’s citizenship mission into skills cadets can use at school, at home, and in their communities.</p>
+            </div>
+            <div class="history-objectives-grid">
+              <article><span class="activity-tag">CITIZENSHIP</span><h4>Contribute with purpose.</h4><p>Learn civic responsibility, respect for others, and ways to support the community through service.</p></article>
+              <article><span class="activity-tag">LEADERSHIP</span><h4>Help a team succeed.</h4><p>Practice communication, planning, decision-making, and taking responsibility for shared work.</p></article>
+              <article><span class="activity-tag">PERSONAL GROWTH</span><h4>Build habits that last.</h4><p>Develop self-discipline, confidence, healthy routines, and the ability to set and meet goals.</p></article>
+            </div>
+          </section>
+          <aside class="other-programs-note">
+            <p class="eyebrow">JROTC ACROSS THE SERVICES</p>
+            <p><strong>Army JROTC is one of several service-sponsored JROTC programs.</strong> Other programs include Air Force, Navy, Marine Corps, and Space Force JROTC. They share youth leadership and citizenship goals, but follow service-specific curricula, uniforms, awards, and standards. This guide focuses on Army JROTC.</p>
+          </aside>
+          <div class="source-credit">
+            <span class="source-label">PROGRAM REFERENCE</span>
+            <p>See the <a href="https://cdn.armygamestudio.com/aau/jrotc/cmresources/CadetPortal/Unit%201/Global/UNIT%201_Text.pdf" target="_blank" rel="noopener noreferrer">Army JROTC LET 1 Unit 1 handbook</a> and the <a href="https://www.usarmyjrotc.com/" target="_blank" rel="noopener noreferrer">Official U.S. Army JROTC program site</a> for course context; your instructor can provide the current unit material.</p>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="panel-achievements" role="tabpanel" aria-labelledby="tab-achievements" tabindex="0" data-panel="achievements" hidden>
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">03 — PROGRESS WORTH CELEBRATING</p>
+              <h2>Every step forward<br /><em>counts.</em></h2>
+            </div>
+            <p class="heading-aside">Awards recognize effort, growth, and contribution—not just being the loudest person in the room.</p>
+          </div>
+
+          <figure class="tab-photo">
+            <img src="images/important-cadet-uniform.jpg" alt="JROTC cadets and service members together during a school visit." />
+            <figcaption><span class="activity-tag">EFFORT · TEAMWORK · ACHIEVEMENT</span><strong>Progress is a team accomplishment.</strong><small>U.S. Army photo by Pfc. Yulbin Lee · Public domain</small></figcaption>
+          </figure>
+
+          <div class="achievement-intro">
+            <div class="achievement-quote"><span aria-hidden="true">“</span><p>Be consistent.<br />Be a good teammate.<br />Keep improving.</p></div>
+            <div class="achievement-copy">
+              <h3>What can you work toward?</h3>
+              <p>Exact awards and criteria vary by school, unit, and current program guidance. Your instructor can explain which ones your battalion offers and how to qualify.</p>
+            </div>
+          </div>
+          <div class="award-grid">
+            <article class="award-card"><span class="award-index">A / 01</span><span class="award-icon" aria-hidden="true">✳</span><h3>Academic growth</h3><p>Look for academic achievement or improvement awards tied to school performance and commitment to learning.</p></article>
+            <article class="award-card"><span class="award-index">A / 02</span><span class="award-icon" aria-hidden="true">✦</span><h3>Leadership &amp; service</h3><p>Service-learning and leadership awards recognize initiative, helping others, and community contribution.</p></article>
+            <article class="award-card"><span class="award-index">A / 03</span><span class="award-icon" aria-hidden="true">✣</span><h3>Participation &amp; teams</h3><p>Some units recognize drill, color guard, event participation, attendance, or team achievements.</p></article>
+            <article class="award-card"><span class="award-index">A / 04</span><span class="award-icon" aria-hidden="true">✧</span><h3>Fitness &amp; citizenship</h3><p>Fitness and good-conduct awards may recognize effort, personal progress, and responsible choices.</p></article>
+          </div>
+          <section class="achievement-reference" aria-labelledby="rank-reference-title">
+            <div class="reference-heading">
+              <p class="eyebrow">RANKS &amp; RECOGNITION</p>
+              <h3 id="rank-reference-title">Common Army JROTC cadet ranks.</h3>
+              <p>These are rank names, not promotion promises. Exact insignia, titles, and which ranks a unit uses are set by the current battalion chart.</p>
+              <p class="key-fact"><strong>Important:</strong> The photos show real insignia, but the battalion’s current chart decides which rank markings and wear positions apply to your uniform.</p>
+            </div>
+            <figure class="rank-reference-photo">
+              <img src="images/parade.jpg" alt="Hohenfels High School Army JROTC cadets march in formation during a school parade." />
+              <figcaption>Hohenfels High School Army JROTC cadets in formation. Rank and award placement vary; use your current battalion chart.</figcaption>
+            </figure>
+            <div class="rank-insignia-grid" aria-label="Army JROTC rank insignia">
+              <figure><img src="images/ranks/cadet-private.svg" alt="Cadet Private rank insignia" /><figcaption><strong>Cadet Private</strong><small>PVT · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-private-first-class.svg" alt="Cadet Private First Class rank insignia" /><figcaption><strong>Cadet Private First Class</strong><small>PFC · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-corporal.svg" alt="Cadet Corporal rank insignia" /><figcaption><strong>Cadet Corporal</strong><small>CPL · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-sergeant.svg" alt="Cadet Sergeant rank insignia" /><figcaption><strong>Cadet Sergeant</strong><small>SGT · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-staff-sergeant.svg" alt="Cadet Staff Sergeant rank insignia" /><figcaption><strong>Cadet Staff Sergeant</strong><small>SSG · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-sergeant-first-class.svg" alt="Cadet Sergeant First Class rank insignia" /><figcaption><strong>Cadet Sergeant First Class</strong><small>SFC · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-master-sergeant.svg" alt="Cadet Master Sergeant rank insignia" /><figcaption><strong>Cadet Master Sergeant</strong><small>MSG · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-first-sergeant.svg" alt="Cadet First Sergeant rank insignia" /><figcaption><strong>Cadet First Sergeant</strong><small>1SG · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-sergeant-major.svg" alt="Cadet Sergeant Major rank insignia" /><figcaption><strong>Cadet Sergeant Major</strong><small>SGM · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-command-sergeant-major.svg" alt="Cadet Command Sergeant Major rank insignia" /><figcaption><strong>Cadet Command Sergeant Major</strong><small>CSM · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-second-lieutenant.png" alt="Cadet Second Lieutenant rank insignia" loading="lazy" /><figcaption><strong>Cadet Second Lieutenant</strong><small>2LT · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-first-lieutenant.png" alt="Cadet First Lieutenant rank insignia" loading="lazy" /><figcaption><strong>Cadet First Lieutenant</strong><small>1LT · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-captain.png" alt="Cadet Captain rank insignia" loading="lazy" /><figcaption><strong>Cadet Captain</strong><small>CPT · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-major.png" alt="Cadet Major rank insignia" loading="lazy" /><figcaption><strong>Cadet Major</strong><small>MAJ · U.S. Army grade insignia · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-lieutenant-colonel.png" alt="Cadet Lieutenant Colonel rank insignia" loading="lazy" /><figcaption><strong>Cadet Lieutenant Colonel</strong><small>LTC · U.S. Army grade insignia · Public domain</small></figcaption></figure>
+              <figure><img src="images/ranks/cadet-colonel.png" alt="Cadet Colonel rank insignia" loading="lazy" /><figcaption><strong>Cadet Colonel</strong><small>COL · U.S. Army grade insignia · Public domain</small></figcaption></figure>
+            </div>
+          </section>
+
+          <section class="recognition-examples" aria-labelledby="recognition-examples-title">
+            <div class="reference-heading">
+              <p class="eyebrow">HOW TO IDENTIFY THEM</p>
+              <h3 id="recognition-examples-title">Arcs identify; ribbons recognize.</h3>
+              <p>These are common examples, not a universal uniform chart. The current Army JROTC Cadet Handbook and your battalion's instructions determine which items are authorized and how to wear them.</p>
+            </div>
+            <div class="recognition-detail-grid">
+              <article class="recognition-detail-card">
+                <span class="activity-tag">SHOULDER ARCS</span>
+                <h4>Curved cloth identifiers</h4>
+                <p>A shoulder arc is a curved fabric tab used on some uniform combinations to identify a school, battalion, or program. It is not a rank or an award.</p>
+                <ul>
+                  <li><strong>School or battalion name:</strong> identifies the cadet's unit.</li>
+                  <li><strong>JROTC or command identifier:</strong> names the program when included in the approved design.</li>
+                  <li><strong>Other unit designation:</strong> used only when listed in the uniform guide.</li>
+                </ul>
+                <p class="recognition-note">Uniform types differ: check the official diagram for the arc's authorized style, side, and placement.</p>
+              </article>
+              <article class="recognition-detail-card">
+                <span class="activity-tag">RIBBON EXAMPLES</span>
+                <h4>Each bar represents an earned award</h4>
+                <p>A ribbon bar displays authorized awards on a uniform. Examples of award categories offered by some units include:</p>
+                <ul>
+                  <li><strong>Academic:</strong> excellence or improvement.</li>
+                  <li><strong>Leadership and service:</strong> leadership performance or service learning.</li>
+                  <li><strong>Participation:</strong> attendance, drill, color guard, or team events.</li>
+                  <li><strong>Fitness and conduct:</strong> achievement, progress, or good conduct.</li>
+                </ul>
+                <p class="recognition-note">Wear only awards you have earned and your instructor has authorized. Use the current award order and uniform-specific placement diagram.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="achievement-reference" aria-labelledby="ribbon-list-title">
+            <div class="reference-heading">
+              <p class="eyebrow">RIBBONS, MEDALS &amp; MEDALLIONS</p>
+              <h3 id="ribbon-list-title">Army JROTC ribbon and award examples.</h3>
+              <p>This catalog follows the ribbon names and color designs in Figure 1.2.36 of the linked LET 1 handbook. Local optional ribbons and eligibility depend on current unit authorization.</p>
+              <p class="key-fact"><strong>Important:</strong> Only wear awards you have earned and that your instructor has authorized for the uniform and event.</p>
+            </div>
+            <div class="table-card">
+              <h4>Official handbook chart and individual award list</h4>
+              <div class="award-chart-layout">
+                <figure class="official-award-chart">
+                  <a href="images/ribbons/official-award-ribbons-chart.jpg" target="_blank" rel="noopener noreferrer">
+                    <img src="images/ribbons/official-award-ribbons-chart.jpg" alt="Army JROTC ribbons and awards in order of precedence, with ribbon colors and award codes from Figure 1.2.36." loading="lazy" />
+                  </a>
+                  <figcaption>Figure 1.2.36 · Army JROTC Ribbons and Awards, Order of Precedence. Select to view at full size.</figcaption>
+                </figure>
+                <p class="chart-source-note">The handbook’s award tables and chart conflict on N-3-11 and N-4-5; its chart also includes N-4-7, which the miscellaneous-award text omits. Those entries are clearly flagged below. Ask cadre which current Cadet Command guidance and local award criteria apply.</p>
+              </div>
+              <div class="table-scroll">
+                <table class="ribbon-table">
+                  <thead><tr><th scope="col">Award / ribbon</th><th scope="col">Code</th><th scope="col">What it recognizes (handbook summary)</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/medal-for-heroism.png" alt="" loading="lazy" /><span>Medal for Heroism</span></span></th><td>National award</td><td>Recognizes a JROTC/NDCC cadet distinguished by an act of heroism. This is a medal, not a coded institutional ribbon.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/superior-cadet-decoration.png" alt="" loading="lazy" /><span>Superior Cadet Decoration</span></span></th><td>National award</td><td>Annual recognition for the outstanding cadet at each LET level.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n1-1.png" alt="" loading="lazy" /><span>Distinguished Cadet Award for Scholastic Excellence</span></span></th><td>N-1-1</td><td>Annual superintendent award for one cadet who shows the highest degree of scholastic excellence.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n1-2.png" alt="" loading="lazy" /><span>Academic Excellence Award</span></span></th><td>N-1-2</td><td>Annual principal award for the highest school academic grades at each LET level.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n1-3.png" alt="" loading="lazy" /><span>Academic Achievement Ribbon</span></span></th><td>N-1-3</td><td>Recognizes cadets who maintain an A in all academic subjects under the handbook criteria.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n1-4.png" alt="" loading="lazy" /><span>Perfect Attendance Ribbon</span></span></th><td>N-1-4</td><td>Recognizes no unexcused absences during the eligibility quarter or semester.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n1-5.png" alt="" loading="lazy" /><span>Student Government Ribbon</span></span></th><td>N-1-5</td><td>Recognizes cadets elected to student government offices.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n1-6.png" alt="" loading="lazy" /><span>LET Service Ribbon</span></span></th><td>N-1-6</td><td>Recognizes successful completion of the first quarter or semester of training in each LET year.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n1-7.png" alt="" loading="lazy" /><span>Locally approved academic award</span></span></th><td>N-1-7</td><td>Optional award; criteria are developed locally and approved through the applicable chain.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n1-8.png" alt="" loading="lazy" /><span>Locally approved academic award</span></span></th><td>N-1-8</td><td>Optional award; criteria are developed locally and approved through the applicable chain.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n1-9.png" alt="" loading="lazy" /><span>Locally approved academic award</span></span></th><td>N-1-9</td><td>Optional award; criteria are developed locally and approved through the applicable chain.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n1-10.png" alt="" loading="lazy" /><span>Locally approved academic award</span></span></th><td>N-1-10</td><td>Optional award; criteria are developed locally and approved through the applicable chain.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-1.png" alt="" loading="lazy" /><span>DAI/SAI Leadership Ribbon</span></span></th><td>N-3-1</td><td>Annual recognition for one cadet per LET level who displays the highest degree of leadership.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-2.png" alt="" loading="lazy" /><span>Personal Appearance Ribbon</span></span></th><td>N-3-2</td><td>Recognizes consistently outstanding personal appearance under unit standards.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-3.png" alt="" loading="lazy" /><span>Proficiency Ribbon</span></span></th><td>N-3-3</td><td>Recognizes a high degree of leadership, academic achievement, and performance of duty.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-4.png" alt="" loading="lazy" /><span>Drill Team Ribbon</span></span></th><td>N-3-4</td><td>Recognizes drill team membership under unit award criteria.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-5.png" alt="" loading="lazy" /><span>Orienteering Ribbon</span></span></th><td>N-3-5</td><td>Recognizes membership on the orienteering team.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-6.png" alt="" loading="lazy" /><span>Color/Honor Guard Ribbon</span></span></th><td>N-3-6</td><td>Recognizes membership in the color or honor guard.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-7.png" alt="" loading="lazy" /><span>Rifle Team Ribbon</span></span></th><td>N-3-7</td><td>Recognizes membership on the rifle team.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-8.png" alt="" loading="lazy" /><span>Adventure Training Ribbon</span></span></th><td>N-3-8</td><td>Recognizes membership in an adventure training unit.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-9.png" alt="" loading="lazy" /><span>Commendation Ribbon</span></span></th><td>N-3-9</td><td>Recognizes duty performance that exceptionally exceeds expectations for grade and experience.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-10.png" alt="" loading="lazy" /><span>Good Conduct Ribbon</span></span></th><td>N-3-10</td><td>Recognizes outstanding conduct and participation.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-11.png" alt="" loading="lazy" /><span>JCLC / Summer Camp Participation Ribbon</span></span></th><td>N-3-11</td><td>Source conflict: Figure 1.2.36 labels this JCLC; the military-award text calls it Summer Camp Participation. Confirm current unit guidance.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-12.png" alt="" loading="lazy" /><span>Locally approved military award</span></span></th><td>N-3-12</td><td>Optional award; criteria are developed locally and approved through the applicable chain.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-13.png" alt="" loading="lazy" /><span>Locally approved military award</span></span></th><td>N-3-13</td><td>Optional award; criteria are developed locally and approved through the applicable chain.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-14.png" alt="" loading="lazy" /><span>Locally approved military award</span></span></th><td>N-3-14</td><td>Optional award; criteria are developed locally and approved through the applicable chain.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n3-15.png" alt="" loading="lazy" /><span>Locally approved military award</span></span></th><td>N-3-15</td><td>Optional award; criteria are developed locally and approved through the applicable chain.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n2-1.png" alt="" loading="lazy" /><span>Varsity Athletic Ribbon</span></span></th><td>N-2-1</td><td>Recognizes cadets who excel in varsity sports.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n2-2.png" alt="" loading="lazy" /><span>Physical Fitness Ribbon</span></span></th><td>N-2-2</td><td>Recognizes excellent physical fitness; use current unit-approved standards rather than relying on dated handbook benchmarks.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n2-3.png" alt="" loading="lazy" /><span>JROTC Athletic Ribbon</span></span></th><td>N-2-3</td><td>Recognizes excellence in JROTC athletics.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n2-4.png" alt="" loading="lazy" /><span>Locally approved athletic award</span></span></th><td>N-2-4</td><td>Optional award; criteria are developed locally and approved through the applicable chain.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n2-5.png" alt="" loading="lazy" /><span>Locally approved athletic award</span></span></th><td>N-2-5</td><td>Optional award; criteria are developed locally and approved through the applicable chain.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n4-1.png" alt="" loading="lazy" /><span>Parade Ribbon</span></span></th><td>N-4-1</td><td>Recognizes participation in local community parades, such as Veterans Day or Memorial Day events.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n4-2.png" alt="" loading="lazy" /><span>Recruiting Ribbon</span></span></th><td>N-4-2</td><td>Recognizes cadets who recruit students into the JROTC program.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n4-3.png" alt="" loading="lazy" /><span>Locally approved miscellaneous award</span></span></th><td>N-4-3</td><td>Optional award; criteria are developed locally and approved through the applicable chain.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n4-4.png" alt="" loading="lazy" /><span>Locally approved miscellaneous award</span></span></th><td>N-4-4</td><td>Optional award; criteria are developed locally and approved through the applicable chain.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n4-5.png" alt="" loading="lazy" /><span>Optional by SAI / Superior Cadet Award</span></span></th><td>N-4-5</td><td>Source conflict: Figure 1.2.36 says Optional by SAI; the miscellaneous-award text calls N-4-5 the Superior Cadet Award for cadet staff officers.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n4-6.png" alt="" loading="lazy" /><span>Service Learning Ribbon</span></span></th><td>N-4-6</td><td>Recognizes participation in service-learning projects.</td></tr>
+                    <tr><th scope="row"><span class="ribbon-award"><img src="images/ribbons/n4-7.png" alt="" loading="lazy" /><span>Excellent Staff Performance</span></span></th><td>N-4-7</td><td>Appears in Figure 1.2.36 but not in the handbook’s miscellaneous-award table; verify whether current unit guidance authorizes it.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="table-note">Ribbon images are crops from the handbook chart. The handbook was created in 2018 and later modified; treat this as a visual reference, not proof of current eligibility or authorization. National sponsor awards beyond the two pictured above have their own criteria and medal designs.</p>
+            </div>
+            <div class="medallion-grid">
+              <article><span class="activity-tag">MEDALS</span><h4>National and service awards</h4><p>Examples include the Legion of Valor Bronze Cross for Achievement, American Legion JROTC awards, SAR or DAR medals, and VFW JROTC recognition. Availability and nomination rules vary by unit and sponsor.</p></article>
+              <article><span class="activity-tag">MEDALLIONS</span><h4>Formal recognition</h4><p>The Army JROTC Achievement Medal and authorized sponsor or local leadership awards may be presented as a medal or medallion. Ask whether the award is worn with the uniform or kept for display.</p></article>
+              <article><span class="activity-tag">RIBBON DEVICES</span><h4>Details matter</h4><p>Devices and order of precedence are award-specific. Do not copy another unit’s rack or attach a device unless the award citation and current guide authorize it.</p></article>
+            </div>
+          </section>
+
+          <section class="achievement-reference" aria-labelledby="award-measurements-title">
+            <div class="reference-heading">
+              <p class="eyebrow">WEAR &amp; PLACEMENT</p>
+              <h3 id="award-measurements-title">Measure from the uniform guide.</h3>
+              <p>Uniform types and cadet programs differ. Use this as a check-in list, then verify every distance against your unit’s current diagram before pinning or sewing anything.</p>
+            </div>
+            <div class="table-card">
+              <div class="table-scroll">
+                <table>
+                  <thead><tr><th scope="col">Item</th><th scope="col">Placement check</th><th scope="col">Measurement note</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">Ribbon rack</th><td>Wear only authorized ribbons, in the prescribed order, level and centered in the designated position.</td><td>On the Army service uniform, the common reference is 1/8 inch above the left breast pocket; check your JROTC uniform diagram for the exact authorized coat and configuration.</td></tr>
+                    <tr><th scope="row">Medals / medallions</th><td>Wear only when authorized for that uniform and occasion; secure them so they hang evenly.</td><td>Use the placement illustration for the specific uniform. Do not estimate from a photograph or assume a medal shares ribbon spacing.</td></tr>
+                    <tr><th scope="row">Rank / insignia</th><td>Match the rank to the battalion chart and the correct shirt, coat, or field uniform location.</td><td>Location and spacing change by insignia and garment; measure from the reference points shown in the approved diagram.</td></tr>
+                    <tr><th scope="row">Nameplate / badges</th><td>Check the correct side, alignment, and combination for the uniform of the day.</td><td>Use the uniform-specific placement diagram and ruler; never transfer measurements from one uniform to another.</td></tr>
+                    <tr><th scope="row">Cords / shoulder items</th><td>Wear only items authorized by the school and unit for that uniform.</td><td>Attachment point, side, and length are set by local guidance. Ask cadre to check before an inspection or ceremony.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+          <div class="note-strip"><span class="note-icon" aria-hidden="true">i</span><p><strong>Examples:</strong> some units offer a JROTC Achievement Medal and awards for academic excellence, service learning, fitness, good conduct, or team participation. Ask your instructor for your unit’s award list, eligibility rules, deadlines, and how ribbons or medals should be worn.</p></div>
+          <div class="source-credit">
+            <span class="source-label">SOURCE &amp; FURTHER READING</span>
+            <p>Ribbon designs and award summaries: <a href="https://cdn.armygamestudio.com/aau/jrotc/cmresources/CadetPortal/Unit%201/Global/UNIT%201_Text.pdf" target="_blank" rel="noopener noreferrer">Army JROTC LET 1 Unit 1 handbook, Figures 1.2.31–1.2.36</a>. For current program information, visit the <a href="https://www.usarmyjrotc.com/" target="_blank" rel="noopener noreferrer">Official U.S. Army JROTC program site</a>; current local authorization controls.</p>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="panel-important" role="tabpanel" aria-labelledby="tab-important" tabindex="0" data-panel="important" hidden>
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">04 — IMPORTANT INFORMATION</p>
+              <h2>Know your standards.<br /><em>Be ready.</em></h2>
+            </div>
+            <p class="heading-aside">LET 1 means Leadership Education and Training Level 1. Your job is to learn the standards and practice them.</p>
+          </div>
+
+          <figure class="tab-photo">
+            <img src="images/history-leadership-challenge.jpg" alt="JROTC cadets work together to study a map during a leadership challenge." />
+            <figcaption><span class="activity-tag">UNIFORM · COURTESY · READINESS</span><strong>Preparedness starts with knowing the standard.</strong><small>JROTC leadership challenge · U.S. Army · Public domain</small></figcaption>
+          </figure>
+          <p class="key-fact"><strong>Uniform standard:</strong> The current unit wear guide takes precedence over photos or this overview. Ask cadre to verify measurements and placement before sewing, pinning, or wearing new insignia.</p>
+
+          <section class="command-section" aria-labelledby="command-title">
+            <div class="reference-heading">
+              <p class="eyebrow">KNOW WHO TO ASK</p>
+              <h3 id="command-title">Follow your chain of command.</h3>
+              <p>A cadet chain helps information and questions reach the right person. The names and structure below are common examples; follow your battalion’s actual organization chart.</p>
+            </div>
+            <div class="command-grid">
+              <ol class="command-list">
+                <li><span>01</span><div><strong>Instructor / cadre</strong><p>Adult leaders set the program, safety expectations, and official standards.</p></div></li>
+                <li><span>02</span><div><strong>Battalion commander &amp; staff</strong><p>Cadet leaders coordinate battalion activities and pass information through the unit.</p></div></li>
+                <li><span>03</span><div><strong>Company / platoon leaders</strong><p>Leaders organize teams, explain tasks, and keep their groups informed.</p></div></li>
+                <li><span>04</span><div><strong>Squad leader &amp; teammates</strong><p>Start with your immediate leader for routine questions; go to cadre for safety, personal, or unresolved concerns.</p></div></li>
+              </ol>
+              <aside class="address-card">
+                <p class="eyebrow">HOW TO ADDRESS CADETS</p>
+                <h4>Be respectful and follow local custom.</h4>
+                <ul>
+                  <li>Use “Cadet” with the rank and last name when your unit teaches that form—for example, “Cadet Sergeant Rivera.”</li>
+                  <li>For instructors, use the title they request, such as “Sir,” “Ma’am,” or their professional title.</li>
+                  <li>If you are unsure, ask once and use the form consistently. Never guess someone’s rank.</li>
+                </ul>
+              </aside>
+            </div>
+          </section>
+
+          <div class="role-grid">
+            <article class="role-card">
+              <p class="eyebrow">UNIFORM BASICS</p>
+              <h3>Wear it with care.</h3>
+              <ol class="number-list">
+                <li><span>01</span><p>Wear the prescribed uniform combination on the assigned day; don't mix pieces or add unapproved items.</p></li>
+                <li><span>02</span><p>Keep it clean, pressed, properly fitted, and in good repair; care for footwear as your unit guide directs.</p></li>
+                <li><span>03</span><p>Place rank, nameplate, ribbons, and other insignia exactly where the official guide shows. Ask before adjusting them.</p></li>
+                <li><span>04</span><p>Follow your instructor's grooming and wear guidance, and keep uniform items safe between uses.</p></li>
+              </ol>
+              <p class="small-print">Uniform combinations, grooming standards, insignia placement, and wear rules are specific to current regulations and your unit. Your instructor’s guidance takes priority over this overview.</p>
+            </article>
+            <article class="role-card rank-card">
+              <p class="eyebrow">RANK RECOGNITION</p>
+              <h3>Notice the insignia.<br />Learn the name.</h3>
+              <p>Use your unit’s rank chart to match insignia to a cadet’s rank. Rank insignia and leadership position are related but not the same thing.</p>
+              <div class="rank-ladder">
+                <div><span class="rank-shape rank-chevron" aria-hidden="true">⌃</span><span><strong>Enlisted cadets</strong><small>Common sequence: PVT → PFC → CPL → SGT → SSG → SFC → MSG → 1SG → SGM → CSM.</small></span></div>
+                <div><span class="rank-shape rank-bar" aria-hidden="true">━</span><span><strong>Cadet officers</strong><small>Common sequence: 2LT → 1LT → CPT → MAJ → LTC → COL.</small></span></div>
+                <div><span class="rank-shape rank-star" aria-hidden="true">✦</span><span><strong>Read the insignia</strong><small>Chevrons, bars, diamonds, and stars can help you tell ranks apart.</small></span></div>
+              </div>
+              <p class="rank-footnote">This is a general guide, not a promotion chart. Rank names, insignia, and standards differ by unit—use your battalion’s chart to identify a specific rank.</p>
+            </article>
+          </div>
+
+          <section class="uniform-section" aria-labelledby="uniforms-title">
+            <div class="reference-heading">
+              <p class="eyebrow">UNIFORM RECOGNITION</p>
+              <h3 id="uniforms-title">Know the common uniform types.</h3>
+              <p>These are real photos of cadets wearing program uniforms, shown as examples rather than exact standards. Items, insignia, and wear rules vary; follow your instructor’s current guide.</p>
+            </div>
+            <div class="uniform-grid">
+              <article class="uniform-card">
+                <img src="images/participate-color-guard-two.jpg" alt="Ramstein High School JROTC cadets wear formal service uniforms while presenting the colors." />
+                <div><span class="activity-tag">CLASS A · SERVICE DRESS</span><h4>Formal occasions</h4><p>Often includes a service coat over a shirt and tie, with authorized insignia and awards. Your unit guide specifies the exact combination.</p></div>
+              </article>
+              <article class="uniform-card">
+                <img src="images/participate-color-guard-one.jpg" alt="JROTC cadets in short-sleeve service shirts line up for a color-guard event." />
+                <div><span class="activity-tag">CLASS B · SHIRT</span><h4>Service uniform option</h4><p>Commonly uses the prescribed shirt and trousers without the service coat. Tie and other items depend on the uniform of the day.</p></div>
+              </article>
+              <article class="uniform-card">
+                <img src="images/achievement-cadets.jpg" alt="Army JROTC cadets wear OCP field uniforms while standing in formation." />
+                <div><span class="activity-tag">OCP · FIELD UNIFORM</span><h4>Training and field activities</h4><p>The Operational Camouflage Pattern uniform is designed for field use. Wear it only as directed and use your unit’s rules for patches and headgear.</p></div>
+              </article>
+            </div>
+          </section>
+
+          <section class="insignia-section" aria-labelledby="insignia-title">
+            <div class="reference-heading">
+              <p class="eyebrow">INSIGNIA &amp; RECOGNITION</p>
+              <h3 id="insignia-title">What do the details mean?</h3>
+            </div>
+            <div class="insignia-grid">
+              <article><span aria-hidden="true">⌃</span><h4>Rank</h4><p>Rank insignia identifies a cadet’s grade. Learn the names and insignia from your battalion’s chart; cadet rank systems can differ by unit.</p></article>
+              <article><span aria-hidden="true">▰</span><h4>Ribbons</h4><p>Ribbons represent awards or achievements. Each unit sets eligibility and the authorized order and placement for wearing them.</p></article>
+              <article><span aria-hidden="true">★</span><h4>Medals &amp; medallions</h4><p>These are formal award pieces that recognize specific accomplishments. Your instructor can explain which awards are available and when they are worn.</p></article>
+              <article><span aria-hidden="true">◒</span><h4>Beret</h4><p>Some units authorize a beret for particular activities or uniform combinations. Follow local guidance for color, fit, insignia, and when to wear it.</p></article>
+            </div>
+          </section>
+
+          <section class="wearing-field-guide" aria-labelledby="wearing-title">
+            <div class="reference-heading">
+              <p class="eyebrow">UNIFORM &amp; CEREMONIAL EQUIPMENT</p>
+              <h3 id="wearing-title">Check it with your instructor.</h3>
+              <p>These real JROTC photos show cadets at unit events. Some show other JROTC services; they are visual context, not Army uniform standards or measurement diagrams. Your instructor and current Army uniform guide are the authority.</p>
+            </div>
+            <div class="wearing-grid">
+              <article class="wearing-card">
+                <img src="images/important-open-ranks.jpg" alt="A Marine Corps JROTC instructor checks a cadet during a supervised open-ranks inspection." />
+                <div><span class="activity-tag">SERVICE &amp; FIELD UNIFORMS</span><h4>Wear and inspect</h4><ol><li>Confirm the uniform combination for the day.</li><li>Check clean, fitted clothing, fasteners, footwear, and authorized items.</li><li>Use the exact insignia placement diagram for that garment; ask cadre to verify before pinning or sewing.</li></ol></div>
+              </article>
+              <article class="wearing-card">
+                <img class="beret-photo" src="images/achievement-uniform-inspection.jpg" alt="A JROTC cadet wears a gray beret during a supervised uniform inspection." />
+                <div><span class="activity-tag">BERET / HEADGEAR</span><h4>Wear only when authorized</h4><ol><li>Check which headgear is prescribed for the uniform and occasion.</li><li>Follow your unit’s fit and insignia instructions; keep the front emblem correctly positioned.</li><li>Store it neatly and follow cadre direction for removal and wear indoors.</li></ol></div>
+              </article>
+              <article class="wearing-card">
+                <img src="images/important-saber-practice.jpg" alt="Marine Corps personnel coaching JROTC cadets during supervised drill practice." />
+                <div><span class="activity-tag">SABERS &amp; COLOR GUARD</span><h4>Formal equipment needs coaching</h4><ol><li>A saber is ceremonial equipment, not part of everyday uniform wear.</li><li>Only use a unit-issued, approved training item when directly supervised by qualified cadre.</li><li>Learn the unit’s approved inspection, storage, and event rules in person; this page is not a handling drill.</li></ol><p class="photo-note">The photo shows supervised drill practice, not a saber technique guide.</p></div>
+              </article>
+              <article class="wearing-card">
+                <img src="images/important-ceremonial-rifle.jpg" alt="Camp Humphreys JROTC cadets present the colors with ceremonial drill rifles." />
+                <div><span class="activity-tag">DRILL RIFLES</span><h4>Safety comes first</h4><ol><li>Use only unit-approved drill equipment during instructor-led practice.</li><li>Do not bring, load, or handle personal firearms; treat every training item as directed by cadre.</li><li>Stop and ask the instructor if you are unsure, equipment is damaged, or anyone feels unsafe.</li></ol><p class="photo-note">The photo depicts supervised ceremonial drill; it is not an operating guide.</p></div>
+              </article>
+            </div>
+          </section>
+
+          <div class="expectations-banner">
+            <span class="banner-label">THE LET 1 CHECKLIST</span>
+            <p>Be on time <span>·</span> Be prepared <span>·</span> Respect others <span>·</span> Follow directions <span>·</span> Ask when unsure</p>
+          </div>
+          <div class="source-credit">
+            <span class="source-label">SOURCE &amp; FURTHER READING</span>
+            <p>Uniform and curriculum reference: <a href="https://www.usarmyjrotc.com/" target="_blank" rel="noopener noreferrer">Official U.S. Army JROTC program site</a>. Request your unit’s current LET 1 Cadet Handbook and uniform guide from your instructor; local standards control.</p>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="panel-participate" role="tabpanel" aria-labelledby="tab-participate" tabindex="0" data-panel="participate" hidden>
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">05 — GET INVOLVED</p>
+              <h2>Participate.<br /><em>Find your team.</em></h2>
+            </div>
+            <p class="heading-aside">Try an activity, build a skill, and contribute to your school and community. Offerings vary by unit.</p>
+          </div>
+
+          <section class="activity-section" aria-labelledby="activities-title">
+            <div class="activity-heading">
+              <p class="eyebrow">FIELD ACTIVITIES · TEAM EVENTS · SERVICE</p>
+              <h3 id="activities-title">Ways to take part.</h3>
+              <p>Ask your instructors which teams and events your school offers and what the time commitment or eligibility requirements are.</p>
+            </div>
+            <div class="activity-grid">
+              <article class="activity-card">
+                <div class="activity-images">
+                  <figure><img src="images/participate-raider-wall.jpg" alt="JROTC cadets work together to climb an obstacle wall during a leadership challenge." /><figcaption>Leadership challenge · Sgt. Brian C. Erickson · Public domain</figcaption></figure>
+                  <figure><img src="images/participate-raider-team.jpg" alt="JROTC cadets compete in a team tug-of-war challenge." /><figcaption>Leadership challenge · U.S. Army photo by Pfc. Yulbin Lee · Public domain</figcaption></figure>
+                </div>
+                <div class="activity-copy"><span class="activity-tag">RAIDER TEAM</span><h4>Move as one.</h4><p>Expect team conditioning, problem-solving, and practice for events such as carries, runs, or obstacle challenges. You’ll build fitness at a safe pace, encourage teammates, and follow coach and safety guidance. Ask what events and fitness requirements your unit offers.</p></div>
+              </article>
+              <article class="activity-card">
+                <div class="activity-images">
+                  <figure><img src="images/color-guard.jpg" alt="Franklin Military Academy JROTC cadets present the colors in ceremonial uniforms." /><figcaption>Virginia Department of Education photo · CC BY 2.0</figcaption></figure>
+                  <figure><img src="images/achievement-color-guard-example.jpg" alt="GHS JROTC cadets present the American and Pennsylvania flags." /><figcaption>National Park Service photo · Public domain</figcaption></figure>
+                </div>
+                <div class="activity-copy"><span class="activity-tag">COLOR GUARD</span><h4>Present the colors.</h4><p>Expect to learn ceremony etiquette, flag care, timing, and coordinated movement. Teams rehearse before school events and community ceremonies; reliability, respectful focus, and practice matter more than prior experience.</p></div>
+              </article>
+              <article class="activity-card">
+                <div class="activity-images">
+                  <figure><img src="images/participate-color-guard-three.jpg" alt="Georgia Area 6 JROTC drill team cadets march past an instructor at a drill team and color guard meet." /><figcaption>U.S. Army Reserve photo by Timothy Hale · Public domain</figcaption></figure>
+                  <figure><img src="images/participate-drill-two.jpg" alt="Army JROTC drill team cadets practice their footwork." /><figcaption>Georgia Area 6 JROTC Drill Team and Color Guard · Public domain</figcaption></figure>
+                </div>
+                <div class="activity-copy"><span class="activity-tag">DRILL AND ARM SQUAD</span><h4>Build precision.</h4><p>Expect repetition, commands, teamwork, and careful attention to timing and spacing. Teams may prepare for inspections, ceremonies, or competitions; instructors teach every movement and equipment safety rule.</p></div>
+              </article>
+              <article class="activity-card">
+                <div class="activity-images">
+                  <figure><img src="images/participate-parade-one.jpg" alt="Eielson Air Force JROTC cadets march in a Patriot Day parade." /><figcaption>U.S. Air Force photo · Public domain</figcaption></figure>
+                  <figure><img src="images/participate-parade-two.jpg" alt="JROTC cadets carry the American flag in Chicago's Memorial Day parade." /><figcaption>U.S. Army photo by Sgt. Aaron Berogan · Public domain</figcaption></figure>
+                </div>
+                <div class="activity-copy"><span class="activity-tag">PARADES &amp; EVENTS</span><h4>Represent your school.</h4><p>Expect early arrival, uniform preparation, event briefings, and time outdoors or in public spaces. Cadets support community traditions, follow event staff directions, and represent their classmates with courtesy.</p></div>
+              </article>
+            </div>
+          </section>
+
+          <div class="extras-layout">
+            <div class="extras-checklist">
+              <h3>First-week quick wins</h3>
+              <ul>
+                <li><span class="checkmark" aria-hidden="true">✓</span><span>Learn your instructor’s name and how to address them.</span></li>
+                <li><span class="checkmark" aria-hidden="true">✓</span><span>Find out when uniform day is and where to get the uniform guide.</span></li>
+                <li><span class="checkmark" aria-hidden="true">✓</span><span>Keep track of announcements, deadlines, and event permission forms.</span></li>
+                <li><span class="checkmark" aria-hidden="true">✓</span><span>Introduce yourself to a teammate and ask how you can help.</span></li>
+                <li><span class="checkmark" aria-hidden="true">✓</span><span>Speak up respectfully if you need clarification or support.</span></li>
+              </ul>
+            </div>
+            <aside class="ask-card">
+              <span class="ask-asterisk" aria-hidden="true">✳</span>
+              <p class="eyebrow">GOOD QUESTIONS TO ASK</p>
+              <h3>Curiosity is<br />a strength.</h3>
+              <div class="question-list">
+                <p>“Where can I find our unit’s rank chart?”</p>
+                <p>“What should I do if a uniform item doesn’t fit?”</p>
+                <p>“Which teams can a new cadet try?”</p>
+                <p>“How do I track award requirements?”</p>
+              </div>
+            </aside>
+          </div>
+          <div class="closing-note">
+            <span class="closing-rule"></span>
+            <p>One day at a time. One good choice at a time.</p>
+            <span class="closing-rule"></span>
+          </div>
+          <div class="source-credit">
+            <span class="source-label">SOURCE &amp; FURTHER READING</span>
+            <p>For LET 1 course material, see your unit’s current Cadet Handbook or Student Learning Plan. Visit the <a href="https://www.usarmyjrotc.com/" target="_blank" rel="noopener noreferrer">Official U.S. Army JROTC program site</a> and ask your instructor for current team, uniform, and award information.</p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <span>CADET FIELD GUIDE <span class="footer-divider">/</span> ARMY JROTC</span>
+        <span>Student reference · Not an official Army publication</span>
+        <a href="#main-content">Back to top ↑</a>
+      </div>
+      <section class="footer-credits" aria-label="Handbook and image credits">
+        <p><strong>Handbook reference:</strong> <a href="https://cdn.armygamestudio.com/aau/jrotc/cmresources/CadetPortal/Unit%201/Global/UNIT%201_Text.pdf" target="_blank" rel="noopener noreferrer">U.S. Army JROTC Cadet Handbook, LET 1 · Unit 1</a>, including Figure 1.2.36 for ribbon colors and precedence. Consult your instructor for current local standards.</p>
+        <p><strong>Official insignia:</strong> <a href="https://commons.wikimedia.org/wiki/File:ArmyJROTC_insignia.jpg" target="_blank" rel="noopener noreferrer">U.S. Army JROTC insignia</a>, U.S. Government · Public domain.</p>
+        <p><strong>Cadet photographs:</strong>
+          <a href="https://commons.wikimedia.org/wiki/File:Army_JROTC_Cadets_from_Waianae_(Hawaii)_High_School%E2%80%99s_Searider_Battalion.jpg" target="_blank" rel="noopener noreferrer">Rachael Tolliver</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:JROTC_Leadership_Challenge_(9637369).jpg" target="_blank" rel="noopener noreferrer">Pfc. Yulbin Lee</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Oxnard_High_School_JROTC_Cadets_Tours_Vandenberg_(8316536).jpg" target="_blank" rel="noopener noreferrer">Senior Airman Tiarra Sibley</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Ansbach_JROTC_drill_team_(7260239).jpg" target="_blank" rel="noopener noreferrer">Capt. Gabrielle Hildebrand</a>, and
+          <a href="https://commons.wikimedia.org/wiki/File:JROTC_leads_parade_(9972867).jpg" target="_blank" rel="noopener noreferrer">Bryan Gatchell</a>
+          · U.S. Government photos, public domain. Color guard photo:
+          <a href="https://commons.wikimedia.org/wiki/File:Franklin_Military_Academy_JROTC_Color_Guard_(34337488534).jpg" target="_blank" rel="noopener noreferrer">Virginia Department of Education</a>,
+          <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>.
+        </p>
+        <p><strong>Additional image credits:</strong>
+          <a href="https://commons.wikimedia.org/wiki/File:JROTC_Leadership_Challenge_(9637371).jpg" target="_blank" rel="noopener noreferrer">JROTC leadership challenge</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:JROTC_cadet_inspection_(2016).jpg" target="_blank" rel="noopener noreferrer">JROTC cadet inspection</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:JROTC_American_Veterans_Award.png" target="_blank" rel="noopener noreferrer">AMVETS JROTC award medal · CC0, TexasBob85</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:GHS_JROTC_cadets_present_the_colors_(91f5993b-f090-4b91-85f8-418254b49abe).JPG" target="_blank" rel="noopener noreferrer">GHS JROTC color guard · NPS</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Wiesbaden_High_School_JROTC_Color_Guard_elevates_school_and_community_events_(8755502).jpg" target="_blank" rel="noopener noreferrer">Wiesbaden JROTC color guard · U.S. DoDEA</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:JROTC_cadets_train_alongside_Pacific_Teachers_of_the_Year_at_Torii_Station_(9993982).jpg" target="_blank" rel="noopener noreferrer">Supervised JROTC inspection · U.S. Army</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Army_JROTC_Cadets_from_Waianae_(Hawaii)_High_School%E2%80%99s_Searider_Battalion.jpg" target="_blank" rel="noopener noreferrer">Waianae Searider Battalion service-uniform formation · Rachael Tolliver</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Veterans_Day_Memorial_Ceremony_(10114414).jpg" target="_blank" rel="noopener noreferrer">Camp Humphreys Veterans Day ceremony · U.S. Army</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:SP-MAGTF_Africa_13_Marines_assist_Sigonella_JROTC_130302-M-LZ697-001.jpg" target="_blank" rel="noopener noreferrer">Supervised JROTC drill practice · Cpl. Timothy Norris</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Cadets_rappel_down_a_60-foot_wall_during_a_JROTC_leadership_challenge.jpg" target="_blank" rel="noopener noreferrer">JROTC leadership challenge wall · Sgt. Brian C. Erickson</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:JROTC_Leadership_Challenge_(9637374).jpg" target="_blank" rel="noopener noreferrer">JROTC team challenge · U.S. Army</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:GHS_JROTC_cadets_present_the_colors_(b1eecc87-eb95-4df8-807b-790ecef0a070).JPG" target="_blank" rel="noopener noreferrer">GHS JROTC color guard · NPS</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Ramstein_High_School_JROTC_cadets_pay_tribute_to_Veterans_at_historic_sites_in_France_(8755486).jpg" target="_blank" rel="noopener noreferrer">Ramstein JROTC color guard · U.S. DoDEA</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Army_Reserve_Staff_Sgt._Eric_Massey_watches_a_unit_file_past_him_at_the_Georgia_Area_6_JROTC_Drill_Team_and_Color_Guard_meet.jpg" target="_blank" rel="noopener noreferrer">Georgia Area 6 JROTC drill team and color guard · Timothy Hale</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Ansbach_JROTC_drill_team_(7260240).jpg" target="_blank" rel="noopener noreferrer">Ansbach JROTC drill team · U.S. Army</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Ansbach_JROTC_drill_team_(7260249).jpg" target="_blank" rel="noopener noreferrer">Ansbach JROTC drill practice · U.S. Army</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Eielson_JROTC_honors_Patriot_Day_120911-F-UP786-029.jpg" target="_blank" rel="noopener noreferrer">Eielson Patriot Day parade · U.S. Air Force</a>, and
+          <a href="https://commons.wikimedia.org/wiki/File:Junior_Reserve_Officers_Training_Corps_cadets,_carrying_the_American_flag,_march_past_the_reviewing_stand_on_State_Street_during_the_city_of_Chicago%E2%80%99s_Memorial_Day_parade.jpg" target="_blank" rel="noopener noreferrer">Chicago Memorial Day parade · Sgt. Aaron Berogan</a>.
+          These additions are public-domain or CC0; photos of other JROTC services are not Army uniform guidance.
+        </p>
+      </section>
+    </footer>
+  </body>
+</html>
