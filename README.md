@@ -1,1 +1,7 @@
-# cautious-web
+# Army JROTC LET 1 Cadet Field Handbook
+
+A responsive, static introduction to Army JROTC for new LET 1 cadets. The tabs cover the program purpose, history, rank and award references, uniform and ceremony expectations, and ways to participate.
+
+Open `index.html` in a browser to view the site. The topic bar uses high-contrast, bordered tabs and works with a mouse, touch, or keyboard (arrow keys, Home, and End). Use the header controls to switch between light and dark mode, choose an olive, navy, plum, or terracotta palette, adjust page/text zoom, or translate the page into Spanish, Chinese, Tagalog, Vietnamese, or Arabic (English is the default). Appearance and language preferences are saved in the browser; translation requires an internet connection and uses Google Translate. The intro cycles through faded JROTC photos and pauses the slideshow when reduced motion is enabled. The home tab includes shortcuts to the other handbook tabs.
+
+Local cadet photos, rank insignia, and individual ribbon examples are in `images/`; image credits and the Army JROTC LET 1 handbook reference are listed on the page. The Goals and Achievements tab catalogs the handbook's ribbon codes and includes the source chart; it flags discrepancies between the handbook's award tables and chart rather than guessing which version is current. Uniform examples use photographs of cadets, not uniform illustrations. Rank systems, ribbons, award criteria, uniform combinations, and wear measurements can vary by unit and uniform. Treat the examples as orientation only and follow current instructor guidance and authorized unit references. Drill rifles and sabers should only be used as approved training equipment under direct instructor supervision.
